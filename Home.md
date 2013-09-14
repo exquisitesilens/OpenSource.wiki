@@ -1,1 +1,1 @@
-Welcome to the OpenSource wiki!
+It is Wiki about OpenSource projects!
