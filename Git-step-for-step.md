@@ -2,6 +2,5 @@
 2. Download TortoiseGit 1.8.5.0 (64 Bit) [tortoisegit](http://code.google.com/p/tortoisegit/wiki/Download?tm=2)
 3. Clone Powershell from [https://github.com/dahlbyk/posh-git](https://github.com/dahlbyk/posh-git)
 4. Configure Powershellprofil (Microsoft.PowerShell_profile.ps1)
-
-'# Load posh-git example profile'
-'. (([System.IO.Path]::GetDirectoryName($PROFILE)) + '\Poshgit\profile.example.ps1')`
+`# Load posh-git example profile`
+`. (([System.IO.Path]::GetDirectoryName($PROFILE)) + '\Poshgit\profile.example.ps1')`
