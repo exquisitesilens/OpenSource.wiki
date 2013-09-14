@@ -1,4 +1,4 @@
-Jenkins is very smart to install and configure.
+[Jenkins](http://jenkins-ci.org/)is very smart to install and configure. 
 My first experience was very good. I have done the follow steps and everything go well: 
  1. Install jenkins-1.530 for Windows (Windows 8) (Java Runtime SE required)
  2. Disable Windows Service "Jenkins", because it does not have sufficient rights to start UI-applications.
