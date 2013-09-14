@@ -4,4 +4,5 @@
 4. Configure Powershellprofil (Microsoft.PowerShell_profile.ps1)
 
    `# Load posh-git example profile`
+
    `. (([System.IO.Path]::GetDirectoryName($PROFILE)) + '\Poshgit\profile.example.ps1')`
