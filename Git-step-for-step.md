@@ -6,3 +6,7 @@
    `# Load posh-git example profile`
 
    `. (([System.IO.Path]::GetDirectoryName($PROFILE)) + '\Poshgit\profile.example.ps1')`
+
+so on keep learning: 
+[7 Useful Git Tips for Beginners](http://sixrevisions.com/web-development/git-tips/)
+
